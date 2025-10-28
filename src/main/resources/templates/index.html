@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8" />
+    <title>ValMarket - Menú Principal</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #d16ba5, #86a8e7, #5ffbf1);
+            color: #fff;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: rgba(0,0,0,0.2);
+            padding: 20px 0;
+            font-size: 26px;
+            font-weight: bold;
+        }
+        .container {
+            width: 90%;
+            max-width: 960px;
+            margin: 40px auto;
+            background: #fff;
+            color: #333;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #5a189a;
+            margin-bottom: 20px;
+        }
+        .menu {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            align-items: center;
+        }
+        .menu a {
+            width: 300px;
+            text-decoration: none;
+            background: #fff;
+            color: #5a189a;
+            padding: 12px 18px;
+            border-radius: 10px;
+            border: 2px solid #9d4edd;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+        .menu a:hover {
+            transform: translateY(-3px);
+            background: #f3e8ff;
+        }
+        p {
+            color: #555;
+            font-size: 14px;
+            margin-top: 25px;
+        }
+    </style>
+</head>
+<body>
+<header>💜 ValMarket — Trabajo CES2</header>
+
+<div class="container">
+    <h2>Menú Principal</h2>
+    <div class="menu">
+        <a th:href="@{/punto1}"> Punto 1 </a>
+        <a th:href="@{/punto2}"> Punto 2 </a>
+        <a th:href="@{/punto3}"> Punto 3 </a>
+        <a th:href="@{/punto4}"> Punto 4 </a>
+        <a th:href="@{/punto5}"> Punto 5 </a>
+    </div>
+    <p>Selecciona un punto para ver los resultados del trabajo.</p>
+</div>
+
+</body>
+</html>
